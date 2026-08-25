@@ -1,0 +1,19 @@
+<ion-content [fullscreen]="true" #content>
+    <ion-header collapse="condense">
+        <ion-toolbar>
+            <ion-title size="large">new</ion-title>
+        </ion-toolbar>
+    </ion-header>
+    
+    <ion-icon name="heart"></ion-icon>
+    <ion-icon name="logo-ionic"></ion-icon>
+    
+    <ion-button (click)="scrollToBottom()">Scroll to Bottom</ion-button>
+    
+    <!-- Add lots of content to make scrolling possible -->
+    @for (item of items; track $index; let i = $index) {
+        <ion-item>
+            <ion-label>Item {{ i + 1 }}</ion-label>
+        </ion-item>
+    }
+</ion-content>
